@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Compose</string>
+    <string name="text_comp">Text composable</string>
+    <string name="text_desc">Displays text and follows the recommended Material Design guidelines.</string>
+    <string name="img_comp">Image composable</string>
+    <string name="img_desc">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="row_comp">Row composable</string>
+    <string name="row_desc">A layout composable that places its children in a horizontal sequence.</string>
+    <string name="col_comp">Column composable</string>
+    <string name="col_desc">A layout composable that places its children in a vertical sequence.</string>
+
+    
+
+</resources>
